@@ -12,7 +12,7 @@ reported results.
 ## Install and run (Python ≥ 3.10)
 ```bash
 pip install -r requirements.txt
-python scripts/run_main.py        # main spec, null model, threshold rule, ε sweep, ω frontier, OAT, tests (~3 min, 1 CPU)
+python scripts/run_main.py        # main spec, null model, threshold rule, ε sweep, ω frontier, OAT, tests
 python scripts/run_gsa.py A       # Sobol block A: privacy outputs (~2 min)
 python scripts/run_gsa.py B       # Sobol block B: reward outputs (~4 min)
 python scripts/make_figures.py    # Figs 4–6 and S1
