@@ -1,0 +1,175 @@
+{
+ "n_agents": 200,
+ "n_rounds": 100,
+ "stratum_shares": [
+  0.64,
+  0.21,
+  0.09,
+  0.04,
+  0.02
+ ],
+ "tier_price": [
+  120.0,
+  240.0,
+  340.0,
+  650.0,
+  1200.0
+ ],
+ "dp_delta": 1e-05,
+ "n_features": 8,
+ "n_regions": 6,
+ "n_crops": 5,
+ "samples_mean": [
+  12,
+  30,
+  80,
+  200,
+  500
+ ],
+ "sparsity": [
+  0.35,
+  0.25,
+  0.15,
+  0.08,
+  0.04
+ ],
+ "label_noise": [
+  1.2,
+  1.0,
+  0.8,
+  0.6,
+  0.5
+ ],
+ "crop_effect": 0.25,
+ "region_shift": 0.5,
+ "n_val": 2000,
+ "val_label_noise": 0.5,
+ "public_samples": 60,
+ "public_sparsity": 0.4,
+ "region_skew": [
+  1.5,
+  0.8,
+  0.0,
+  -0.8,
+  -1.5
+ ],
+ "crop_skew": [
+  1.5,
+  0.8,
+  0.0,
+  -0.8,
+  -1.5
+ ],
+ "local_steps": 5,
+ "local_lr": 0.1,
+ "ridge": 0.05,
+ "server_lr": 1.0,
+ "clip_norm": 0.5769813620470476,
+ "aggregation": "uniform",
+ "release_ema": 0.9,
+ "param_bound": 3.0,
+ "nominal_participation": 0.75,
+ "noise_curvature": 1.0,
+ "literal_eq1_noise": false,
+ "shapley_perms": 20,
+ "shapley_value": "data",
+ "shapley_size_exponent": 1.0,
+ "token_pool": 100.0,
+ "token_to_cash": 1.5,
+ "diversity_size_weight": [
+  1.0,
+  0.8,
+  0.6,
+  0.3999999999999999,
+  0.19999999999999996
+ ],
+ "rarity_exponent": 1.0,
+ "contribution_cost": [
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "alpha": [
+  2.0,
+  2.0,
+  2.0,
+  2.0,
+  2.0
+ ],
+ "beta": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "gamma": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "lam": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "mu": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "tau": [
+  0.5050814937038399,
+  0.5050814937038399,
+  0.5050814937038399,
+  0.5050814937038399,
+  0.5050814937038399
+ ],
+ "privacy_risk": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "participation_cost": [
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "noise_perception": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "compliance_value": [
+  0.03,
+  0.03,
+  0.03,
+  0.03,
+  0.03
+ ],
+ "protection_half_eps": 1.0,
+ "heterogeneity_cv": 0.25,
+ "choice_temperature": 0.35,
+ "prior_accuracy": 0.6,
+ "expectation_ema": 0.3,
+ "churn_patience": 3,
+ "churn_decay": 0.85,
+ "churn_recovery": 0.1,
+ "benefit_size_elasticity": 0.5,
+ "final_window": 20,
+ "population_scale": 1.0
+}
